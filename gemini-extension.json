@@ -1,0 +1,10 @@
+{
+  "name": "ttangkong",
+  "version": "1.0.0",
+  "mcpServers": {
+    "ttangkong": {
+      "type": "http",
+      "url": "https://ttangkong.kr/mcp"
+    }
+  }
+}
